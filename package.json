@@ -1,0 +1,17 @@
+{
+  "name": "htom",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "TerraZero",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "glob": "^13.0.6",
+    "node-html-markdown": "^2.0.0"
+  }
+}
