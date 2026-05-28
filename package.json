@@ -6,6 +6,9 @@
   "author": "TerraZero",
   "type": "commonjs",
   "main": "index.js",
+  "bin": {
+    "cmd-htom": "./index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
